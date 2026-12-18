@@ -1,3 +1,42 @@
+# Harshvardhan Chavan | Cloud & DevOps Engineer
+
+Welcome to my personal portfolio repository!
+
+## About Me
+I am an aspiring Cloud & DevOps Engineer based in Pune, Maharashtra. I am currently pursuing MCA at Fortune Cloud, Pune, and learning cloud technologies and DevOps practices through hands-on projects.
+
+## Technical Skills
+- AWS Cloud
+- Linux
+- Git & GitHub
+- GitLab
+- Python
+- Docker
+- Jenkins
+- Terraform
+- Kubernetes
+- SQL
+
+## Projects
+- Automated EC2 Snapshots using AWS Lambda & EventBridge
+- AWS Cloud Web Hosting
+- Three-Tier Architecture
+- Git Branching and Merging
+- Python and Node.js Projects
+
+## Live Portfolio
+https://harshcloud1243.github.io/Harshvardhan-Portfolio/
+
+## Connect With Me
+- GitHub: https://github.com/harshcloud1243
+- LinkedIn: https://www.linkedin.com/in/harshvardhan-chavhan
+- Email: chavant570@gmail.com
+
+## Location
+Pune, Maharashtra, India
+
+---
+© 2026 Harshvardhan Chavan. All Rights Reserved.
 # Harshvardhan Chavan — Cloud & DevOps Portfolio
 
 A responsive static portfolio built with HTML, CSS and JavaScript.
@@ -13,12 +52,6 @@ Open `index.html` in a browser.
 5. Under **Build and deployment**, choose **Deploy from a branch**.
 6. Select branch **main** and folder **/(root)**, then click **Save**.
 7. Wait for GitHub Pages to publish. Your site URL will appear in the Pages section.
-
-If the repository is named `harshcloud1243.github.io`, the URL is:
-https://harshcloud1243.github.io/
-
-If you use a repository named `portfolio`, the URL is:
-https://harshcloud1243.github.io/portfolio/
 
 ## Before sharing
 - Confirm the phone number and email are okay to display publicly.
